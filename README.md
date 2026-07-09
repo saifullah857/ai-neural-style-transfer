@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=SnapPaint&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turn%20Any%20Photo%20Into%20a%20Painting%20%E2%80%94%20in%20One%20Tap&descAlignY=52&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=AI%20SnapPaint&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turn%20Any%20Photo%20Into%20a%20Stylish%20Image%20%E2%80%94%20Saif%27s%20AI%20Project&descAlignY=52&descSize=17" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=40&lines=Like+an+Instagram+filter+%E2%80%94+but+AI-painted+%F0%9F%8E%A8;Snap+a+photo.+Pick+an+art+style.+Done.;No+design+skills+needed.+Just+upload+and+go." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=40&lines=Like+an+Instagram+filter+%E2%80%94+but+AI-painted+%F0%9F%8E%A8;Snap+a+photo.+Pick+a+style.+Done.;Built+with+%E2%9D%A4%EF%B8%8F+by+Saif+Ullah" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -14,10 +14,10 @@
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](#-license)
 
-[![Stars](https://img.shields.io/github/stars/saifullah857/snappaint?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/snappaint/stargazers)
-[![Forks](https://img.shields.io/github/forks/saifullah857/snappaint?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/snappaint/network/members)
-[![Issues](https://img.shields.io/github/issues/saifullah857/snappaint?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/snappaint/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/snappaint?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/snappaint/commits/main)
+[![Stars](https://img.shields.io/github/stars/saifullah857/ai-snappaint?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/ai-snappaint/stargazers)
+[![Forks](https://img.shields.io/github/forks/saifullah857/ai-snappaint?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/ai-snappaint/network/members)
+[![Issues](https://img.shields.io/github/issues/saifullah857/ai-snappaint?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/ai-snappaint/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/ai-snappaint?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/ai-snappaint/commits/main)
 
 <br/>
 
@@ -29,7 +29,9 @@
 
 ## 📌 Overview
 
-**SnapPaint** turns your photos into art — just like an Instagram or Snapchat filter, except instead of a simple color tweak, an AI actually **repaints your photo in the style of any picture you give it** (a famous painting, a sketch, a texture — anything). Upload a photo, pick a style, and get your result back in seconds.
+**AI SnapPaint** turns your photos into art — just like an Instagram or Snapchat filter, except instead of a simple color tweak, an AI actually **repaints your photo in the style of any picture you give it** (a famous painting, a sketch, a texture — anything). Upload a photo, pick a style, and get your result back in seconds.
+
+Built by **Saif Ullah** as an end-to-end AI project — from training the model to shipping the web app.
 
 Behind the scenes it's powered by a technique called **AdaIN (Adaptive Instance Normalization)**, a deep-learning method that copies the "look and feel" (colors, brush strokes, texture) of one image onto another — without needing to retrain anything for each new style.
 
@@ -121,7 +123,7 @@ flowchart LR
 ## 🗂️ Project Structure
 
 ```
-snappaint/
+ai-snappaint/
 ├── 📁 Demo_IO_Images/            # Sample input/output pairs shown in this README
 │   ├── i-p/                      # Content & style inputs
 │   └── o-p/                      # Stylized outputs
@@ -163,8 +165,8 @@ snappaint/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/saifullah857/snappaint.git
-cd snappaint
+git clone https://github.com/saifullah857/ai-snappaint.git
+cd ai-snappaint
 ```
 
 ### 2️⃣ Create a virtual environment (recommended)
