@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Paintify&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Instant%20AI%20Art%20Filters%20%E2%80%94%20Powered%20by%20Neural%20Style%20Transfer&descAlignY=52&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=SnapPaint&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turn%20Any%20Photo%20Into%20a%20Painting%20%E2%80%94%20in%20One%20Tap&descAlignY=52&descSize=17" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=60&lines=Like+an+Instagram+filter+%E2%80%94+but+AI-painted+%F0%9F%8E%A8;Any+photo.+Any+art+style.+One+tap.;Adaptive+Instance+Normalization+(AdaIN)+in+PyTorch" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=40&lines=Like+an+Instagram+filter+%E2%80%94+but+AI-painted+%F0%9F%8E%A8;Snap+a+photo.+Pick+an+art+style.+Done.;No+design+skills+needed.+Just+upload+and+go." alt="Typing SVG" />
 
 <br/><br/>
 
@@ -14,10 +14,10 @@
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](#-license)
 
-[![Stars](https://img.shields.io/github/stars/saifullah857/paintify?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/paintify/stargazers)
-[![Forks](https://img.shields.io/github/forks/saifullah857/paintify?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/paintify/network/members)
-[![Issues](https://img.shields.io/github/issues/saifullah857/paintify?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/paintify/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/paintify?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/paintify/commits/main)
+[![Stars](https://img.shields.io/github/stars/saifullah857/snappaint?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/snappaint/stargazers)
+[![Forks](https://img.shields.io/github/forks/saifullah857/snappaint?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/snappaint/network/members)
+[![Issues](https://img.shields.io/github/issues/saifullah857/snappaint?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/snappaint/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/snappaint?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/snappaint/commits/main)
 
 <br/>
 
@@ -29,11 +29,11 @@
 
 ## 📌 Overview
 
-**Paintify** is an AI-powered "photo filter" web app — think Instagram/Snapchat filters, except instead of a preset color grade, your photo is **repainted by a neural network in the style of any artwork you choose**, in a single forward pass, with **no per-image optimization**.
+**SnapPaint** turns your photos into art — just like an Instagram or Snapchat filter, except instead of a simple color tweak, an AI actually **repaints your photo in the style of any picture you give it** (a famous painting, a sketch, a texture — anything). Upload a photo, pick a style, and get your result back in seconds.
 
-Under the hood it implements **AdaIN (Adaptive Instance Normalization)**, the technique introduced in *"Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization"* (Huang & Belongie), wrapped in a clean, animated **Flask web UI**: pick a photo, pick a "filter" (style image), and get an instantly stylized result.
+Behind the scenes it's powered by a technique called **AdaIN (Adaptive Instance Normalization)**, a deep-learning method that copies the "look and feel" (colors, brush strokes, texture) of one image onto another — without needing to retrain anything for each new style.
 
-> 🧵 Your photo → VGG encoder → borrow the "look" (color/texture statistics) of the style image → lightweight decoder → filtered artwork.
+> 🧵 Your photo → the AI looks at both images → borrows the "look" of the style photo → paints it onto yours → done.
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="500">
@@ -121,7 +121,7 @@ flowchart LR
 ## 🗂️ Project Structure
 
 ```
-paintify/
+snappaint/
 ├── 📁 Demo_IO_Images/            # Sample input/output pairs shown in this README
 │   ├── i-p/                      # Content & style inputs
 │   └── o-p/                      # Stylized outputs
@@ -163,8 +163,8 @@ paintify/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/saifullah857/paintify.git
-cd paintify
+git clone https://github.com/saifullah857/snappaint.git
+cd snappaint
 ```
 
 ### 2️⃣ Create a virtual environment (recommended)
