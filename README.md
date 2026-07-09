@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=AI%20Neural%20Style%20Transfer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AdaIN-based%20Real-Time%20Style%20Transfer%20%7C%20PyTorch%20%2B%20Flask&descAlignY=55&descSize=18" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=80&lines=Turn+any+photo+into+a+masterpiece+%F0%9F%8E%A8;Adaptive+Instance+Normalization+(AdaIN);Real-Time+Arbitrary+Style+Transfer+in+PyTorch" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Paintify&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Instant%20AI%20Art%20Filters%20%E2%80%94%20Powered%20by%20Neural%20Style%20Transfer&descAlignY=52&descSize=17" width="100%"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=60&lines=Like+an+Instagram+filter+%E2%80%94+but+AI-painted+%F0%9F%8E%A8;Any+photo.+Any+art+style.+One+tap.;Adaptive+Instance+Normalization+(AdaIN)+in+PyTorch" alt="Typing SVG" />
+
+<br/><br/>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.2.2-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -12,10 +14,10 @@
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](#-license)
 
-[![Stars](https://img.shields.io/github/stars/saifullah857/ai-nst-project?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/ai-nst-project/stargazers)
-[![Forks](https://img.shields.io/github/forks/saifullah857/ai-nst-project?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/ai-nst-project/network/members)
-[![Issues](https://img.shields.io/github/issues/saifullah857/ai-nst-project?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/ai-nst-project/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/ai-nst-project?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/ai-nst-project/commits/main)
+[![Stars](https://img.shields.io/github/stars/saifullah857/paintify?style=for-the-badge&color=gold&logo=github)](https://github.com/saifullah857/paintify/stargazers)
+[![Forks](https://img.shields.io/github/forks/saifullah857/paintify?style=for-the-badge&color=blue&logo=github)](https://github.com/saifullah857/paintify/network/members)
+[![Issues](https://img.shields.io/github/issues/saifullah857/paintify?style=for-the-badge&color=red&logo=github)](https://github.com/saifullah857/paintify/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/saifullah857/paintify?style=for-the-badge&color=success&logo=git)](https://github.com/saifullah857/paintify/commits/main)
 
 <br/>
 
@@ -27,11 +29,11 @@
 
 ## 📌 Overview
 
-**AI Neural Style Transfer** is a deep-learning web application that repaints any photograph in the visual style of a famous painting (or any style image you provide) — **in a single forward pass**, no per-image optimization required.
+**Paintify** is an AI-powered "photo filter" web app — think Instagram/Snapchat filters, except instead of a preset color grade, your photo is **repainted by a neural network in the style of any artwork you choose**, in a single forward pass, with **no per-image optimization**.
 
-It implements **AdaIN (Adaptive Instance Normalization)**, the technique introduced in *"Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization"* (Huang & Belongie), wrapped in a clean, animated **Flask web UI** where users upload a content image + a style image and get a stylized result back instantly.
+Under the hood it implements **AdaIN (Adaptive Instance Normalization)**, the technique introduced in *"Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization"* (Huang & Belongie), wrapped in a clean, animated **Flask web UI**: pick a photo, pick a "filter" (style image), and get an instantly stylized result.
 
-> 🧵 Content image → VGG encoder → align feature statistics to style → lightweight decoder → stylized image.
+> 🧵 Your photo → VGG encoder → borrow the "look" (color/texture statistics) of the style image → lightweight decoder → filtered artwork.
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="500">
@@ -45,14 +47,14 @@ It implements **AdaIN (Adaptive Instance Normalization)**, the technique introdu
 <tr>
 <td width="50%">
 
-### 🎨 Arbitrary Style Transfer
-Stylize any content image with **any** style image at inference time — no retraining needed per style, thanks to AdaIN's statistics-alignment trick.
+### 🎨 Unlimited "Filters"
+Any image can be a filter — a Van Gogh painting, a sketch, a texture. No retraining per style, thanks to AdaIN's statistics-alignment trick.
 
-### ⚡ Real-Time Inference
-A single encoder–decoder forward pass produces results in seconds, unlike classic Gatys-style iterative optimization.
+### ⚡ Instant Results
+A single encoder–decoder forward pass produces your filtered photo in seconds — unlike classic Gatys-style iterative optimization.
 
-### 🎚️ Adjustable Style Strength (α)
-An interpolation `alpha` parameter blends content and style features, giving fine control over how strongly the style is applied.
+### 🎚️ Filter Intensity (α)
+An interpolation `alpha` parameter blends content and style features — just like an intensity slider on Instagram/Snapchat filters.
 
 </td>
 <td width="50%">
@@ -119,7 +121,7 @@ flowchart LR
 ## 🗂️ Project Structure
 
 ```
-ai-nst-project/
+paintify/
 ├── 📁 Demo_IO_Images/            # Sample input/output pairs shown in this README
 │   ├── i-p/                      # Content & style inputs
 │   └── o-p/                      # Stylized outputs
@@ -161,8 +163,8 @@ ai-nst-project/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/saifullah857/ai-nst-project.git
-cd ai-nst-project
+git clone https://github.com/saifullah857/paintify.git
+cd paintify
 ```
 
 ### 2️⃣ Create a virtual environment (recommended)
@@ -201,10 +203,10 @@ Then open **http://localhost:5000** in your browser. 🎉
 ## 🚀 Quick Start
 
 1. Open the web app.
-2. Upload a **content image** (the photo you want to restyle).
-3. Upload a **style image** (the painting / texture to apply).
-4. Adjust the **alpha** slider to control style strength (`0` = original content, `1` = full style).
-5. Hit **Transfer Style** and download your result.
+2. Upload your **photo** (the image you want to filter).
+3. Pick a **"filter"** — any style image (painting, sketch, texture).
+4. Adjust the **alpha** slider to control filter intensity (`0` = original photo, `1` = full filter).
+5. Hit **Transfer Style** and download your art. 🎨
 
 ---
 
